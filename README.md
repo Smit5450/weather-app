@@ -1,16 +1,115 @@
-# React + Vite
+# 🌦️ Weather App
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A modern and responsive Weather Application built using React.js and Tailwind CSS.
 
-Currently, two official plugins are available:
+This app allows users to search weather information for any city in the world using the OpenWeather API.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+---
 
-## React Compiler
+## 🌐 Live Demo
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+Frontend: https://weather-app-pi-five-gjebvta8am.vercel.app/
 
-## Expanding the ESLint configuration
+---
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## ✨ Features
+
+* 🔍 Search weather by city name
+* 🌡️ Real-time temperature data
+* 💨 Wind speed information
+* 💧 Humidity details
+* 🌤️ Dynamic weather icons
+* 🎨 Dynamic background based on weather conditions
+* 🌙 Dark / Light mode toggle
+* 🕘 Recent search history
+* ⏳ Loading states
+* ❌ Error handling
+* 📱 Fully responsive design
+
+---
+
+## 🛠️ Tech Stack
+
+### Frontend
+
+* React.js
+* Tailwind CSS
+* Vite
+
+### API
+
+* OpenWeather API
+
+### Deployment
+
+* Vercel
+
+---
+
+## ⚙️ Installation
+
+### Clone Repository
+
+```bash
+git clone YOUR_GITHUB_REPO_URL
+```
+
+---
+
+### Install Dependencies
+
+```bash
+npm install
+```
+
+---
+
+### Run Development Server
+
+```bash
+npm run dev
+```
+
+---
+
+## 🔐 Environment Variables
+
+Create a `.env` file in the root directory:
+
+```env
+VITE_WEATHER_API_KEY=YOUR_API_KEY
+```
+
+---
+
+## 📚 What I Learned
+
+This project helped me improve my understanding of:
+
+* React component architecture
+* Props and state management
+* API integration using fetch
+* Async/await
+* Loading and error handling
+* LocalStorage
+* Dynamic UI rendering
+* Responsive design
+* Deployment with Vercel
+
+---
+
+## 📱 Responsive Design
+
+The application works smoothly on:
+
+* Mobile
+* Tablet
+* Desktop
+
+---
+
+## 👨‍💻 Author
+
+Smit Patel
+
+Backend Developer learning Fullstack Development 🚀
